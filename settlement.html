@@ -152,7 +152,7 @@
             <div class="feature"><div class="feature-num">03</div><h4>Bilateral Pre-Netting</h4><p>Per-pair bilateral position tracking at the settlement layer. A single transaction records sender debit, receiver credit and bilateral flow data. Basis for pacs.008 and pacs.009 settlement instruction generation.</p></div>
             <div class="feature"><div class="feature-num">04</div><h4>Residual Carry-Forward</h4><p>CHIPS-model carry-forward. Sub-threshold net positions carry to the next window, expanding the netting pool across windows for genuine compression improvement. Configurable per corridor.</p></div>
             <div class="feature"><div class="feature-num">05</div><h4>Cryptographic Privacy</h4><p>Payment amounts are confidential to the parties. No trusted hardware and no trusted setup.</p></div>
-            <div class="feature"><div class="feature-num">06</div><h4>Post-Quantum Authentication</h4><p>ML-DSA (FIPS 204) signatures and ML-KEM (FIPS 203) key encapsulation, hybrid with ECDSA for migration. Deployed on testnet.</p></div>
+            <div class="feature"><div class="feature-num">06</div><h4>Post-Quantum Authentication</h4><p>Settlement attestations are signed with ML-DSA (FIPS 204), deployed on testnet, with ML-KEM (FIPS 203) key encapsulation. Transaction signing remains ECDSA during a staged migration.</p></div>
         </div>
     </div></section>
 
