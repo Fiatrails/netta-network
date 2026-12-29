@@ -263,20 +263,20 @@
                     <img src="assets/qedis-logo-dark.png" alt="Qedis" style="height: 36px; width: auto;">
                 </a>
                 <div>
-                    <p style="font-size: 15px; color: var(--gray-800); margin: 0; line-height: 1.6;">Privacy by <a href="https://qedis.io" target="_blank" rel="noopener noreferrer" style="color: var(--navy); font-weight: 500; text-decoration: none;">Qedis</a> — the cryptographic privacy and post-quantum runtime, owned by Digitalyze Labs Ltd and perpetually licensed to the NETTA group. Verifiable confidentiality with no single-party key, no trusted hardware, and no trusted setup.</p>
+                    <p style="font-size: 15px; color: var(--gray-800); margin: 0; line-height: 1.6;">Privacy by <a href="https://qedis.io" target="_blank" rel="noopener noreferrer" style="color: var(--navy); font-weight: 500; text-decoration: none;">Qedis</a> — the cryptographic privacy and post-quantum runtime, owned by Digitalyze Labs Ltd and perpetually licensed to the NETTA group. Verifiable confidentiality with no trusted hardware and no trusted setup.</p>
                 </div>
             </div>
 
-            <p>Qedis provides a substrate-agnostic privacy architecture with no single-party key, no trusted hardware and no trusted setup. Supervisory visibility is reconstructed only under threshold, multi-party control, with every reconstruction and delegated access recorded on-chain. Obligation amounts are netted homomorphically on committed values; metadata is encrypted; proofs are transparent and post-quantum ready; counterparty addressing is unlinkable; key custody is distributed.</p>
+            <p>Qedis provides a substrate-agnostic privacy architecture with no trusted hardware and no trusted setup. As in any settlement system, the operator sees what it settles. Obligation amounts are netted homomorphically on committed values, so other participants and readers of the ledger do not see them; the corridor's counter-attester can, as its role requires. Proofs are transparent, and every delegated access is recorded on-chain.</p>
 
             <div class="specs-grid">
                 <div class="spec">
                     <div class="spec-label">Confidentiality</div>
-                    <div class="spec-value">Homomorphic netting on committed values — amounts never disclosed to the chain</div>
+                    <div class="spec-value">Homomorphic netting on committed values — amounts not visible on the ledger</div>
                 </div>
                 <div class="spec">
                     <div class="spec-label">Verifiability</div>
-                    <div class="spec-value">Transparent proofs with no trusted setup; post-quantum proof backend</div>
+                    <div class="spec-value">Transparent proofs with no trusted setup</div>
                 </div>
                 <div class="spec">
                     <div class="spec-label">Supervisory access</div>
@@ -294,7 +294,7 @@
         <!-- POST-QUANTUM -->
         <section class="section">
             <h2>Post-Quantum Cryptography</h2>
-            <p>ML-DSA (FIPS 204) signatures and ML-KEM (FIPS 203) key encapsulation, hybrid with ECDSA for migration. Deployed on testnet through a FIPS-validated library.</p>
+            <p>ML-DSA (FIPS 204) signatures and ML-KEM (FIPS 203) key encapsulation, hybrid with ECDSA for migration. Deployed on testnet.</p>
         </section>
 
         <!-- MULTI-TENANCY -->
@@ -435,7 +435,7 @@
                             <img src="assets/qedis-logo-dark.png" alt="Qedis" style="height: 24px; width: auto; filter: brightness(0) invert(1);">
                         </a>
                     </div>
-                    <p class="powered-desc">Perpetually licensed institutional privacy layer. No single-party key, no trusted hardware, post-quantum.</p>
+                    <p class="powered-desc">Perpetually licensed institutional privacy layer. No trusted hardware, no trusted setup.</p>
                 </div>
             </div>
 
