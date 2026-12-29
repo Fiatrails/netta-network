@@ -151,7 +151,7 @@
             <div class="feature"><div class="feature-num">02</div><h4>Cross-Corridor Netting</h4><p>Second layer of netting across corridors sharing the same currency. Additional savings on residual net positions after per-corridor netting. Effect scales with every new corridor per currency.</p></div>
             <div class="feature"><div class="feature-num">03</div><h4>Bilateral Pre-Netting</h4><p>Per-pair bilateral position tracking at the settlement layer. A single transaction records sender debit, receiver credit and bilateral flow data. Basis for pacs.008 and pacs.009 settlement instruction generation.</p></div>
             <div class="feature"><div class="feature-num">04</div><h4>Residual Carry-Forward</h4><p>CHIPS-model carry-forward. Sub-threshold net positions carry to the next window, expanding the netting pool across windows for genuine compression improvement. Configurable per corridor.</p></div>
-            <div class="feature"><div class="feature-num">05</div><h4>Cryptographic Privacy</h4><p>Homomorphic netting on committed values — amounts are not visible on the ledger. Transparent proofs with no trusted setup. No trusted hardware.</p></div>
+            <div class="feature"><div class="feature-num">05</div><h4>Cryptographic Privacy</h4><p>Payment amounts are confidential to the parties. No trusted hardware and no trusted setup.</p></div>
             <div class="feature"><div class="feature-num">06</div><h4>Post-Quantum Authentication</h4><p>ML-DSA (FIPS 204) signatures and ML-KEM (FIPS 203) key encapsulation, hybrid with ECDSA for migration. Deployed on testnet.</p></div>
         </div>
     </div></section>
@@ -175,11 +175,11 @@
         <div class="section-header">
             <div class="section-label">Data Sovereignty</div>
             <h2 class="section-title">Participant-sovereign data delegation</h2>
-            <p class="section-desc">Participants control who sees their data. Delegation is granular, time-limited, revocable, and produces an immutable on-chain audit trail.</p>
+            <p class="section-desc">Participants control who sees their data. Delegation is granular and revocable, and every grant and revocation is on record.</p>
         </div>
         <div class="two-col">
             <div class="info-card"><h4>Delegation Model</h4>
-                <ul class="info-list"><li>Grant view access — scoped, with expiry, revocable</li><li>Revoke view access — instant, on-chain</li><li>On-chain audit trail of every delegated access</li></ul>
+                <ul class="info-list"><li>Grant view access — scoped and revocable</li><li>Revoke view access — instant, on-chain</li><li>Scoped, revocable access, with every grant on record</li></ul>
             </div>
             <div class="info-card"><h4>Designed For</h4>
                 <ul class="info-list"><li>Regulators and central bank supervisors</li><li>External auditors and compliance officers</li><li>Correspondent banking partners</li><li>Insurers and credit assessors</li><li>Legal and dispute resolution</li></ul>
