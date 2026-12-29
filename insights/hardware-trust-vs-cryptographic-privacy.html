@@ -222,7 +222,7 @@
 
                 <h2>The cryptographic alternative</h2>
 
-                <p>Cryptographic privacy takes a fundamentally different approach. Instead of running plaintext computation inside an isolated hardware environment, it transforms the data itself so that useful computation can be performed on committed values without ever decrypting them. Obligation amounts are committed rather than revealed, and the netting arithmetic runs on the commitments; range proofs establish that committed values are valid without disclosing them; metadata is encrypted under authenticated schemes.</p>
+                <p>Cryptographic privacy takes a fundamentally different approach. Instead of running plaintext computation inside an isolated hardware environment, it transforms the data itself so that useful computation can be performed on committed values without ever decrypting them. Obligation amounts are committed rather than revealed, and the netting arithmetic runs on the commitments; range proofs establish that committed values are valid without disclosing them.</p>
 
                 <p>The performance trade-off is real: arithmetic on committed values is slower than plaintext arithmetic inside an enclave. But the relevant benchmark is not microseconds; it is the settlement window, and cryptographic netting comfortably fits inside it.</p>
 
@@ -244,7 +244,7 @@
 
                 <h2>Where NETTA stands</h2>
 
-                <p>NETTA's privacy is cryptographic, not hardware-based: homomorphic netting on committed values, no trusted hardware, no trusted setup, and post-quantum signatures and key encapsulation. As in any settlement system, the operator sees what it settles; other participants do not. There is no trusted execution environment in the architecture; no hardware manufacturer serves as a root of trust. Supervisory observability is provided through tiered view keys that are scoped, time-bounded and revocable, with an audit trail.</p>
+                <p>NETTA's privacy is cryptographic, not hardware-based: no trusted hardware, no trusted setup, and post-quantum authentication. As in any settlement system, the operator sees what it settles; other participants do not. No hardware manufacturer serves as a root of trust. Supervisors are given scoped, revocable access, and every grant is on record.</p>
 
                 <p>NETTA's runtime is Qedis, owned by Digitalyze Labs Ltd and perpetually licensed to the NETTA group; the Foundation holds its own privacy filing. Technical detail is available under NDA.</p>
 
